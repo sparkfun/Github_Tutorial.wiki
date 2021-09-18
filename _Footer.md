@@ -1,0 +1,1 @@
+I wish you could describe the possibilities of filtering, feature extraction and classification separately.
