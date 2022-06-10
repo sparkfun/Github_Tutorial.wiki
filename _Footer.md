@@ -1,1 +1,1 @@
-Markdown is awesome!
+Markdown is truly awesome!
